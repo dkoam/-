@@ -1,0 +1,15 @@
+name: NickPlugin
+version: 1.0.0
+main: com.example.nick.NickPlugin
+api-version: "26.3"
+description: /변경 (플레이어) (닉네임) 으로 모든 사람의 이름을 커스텀
+commands:
+  nickname:
+    description: 플레이어의 닉네임을 변경합니다
+    usage: /변경 <플레이어> <바꿀닉네임|초기화>
+    aliases: [변경, nick]
+    permission: nickplugin.use
+permissions:
+  nickplugin.use:
+    description: 닉네임 변경 명령어 사용 권한
+    default: op
